@@ -328,13 +328,7 @@ If you use this code in your research, please cite:
 }
 ```
 
-## 📞 Contact
-
-- **Author**: Sarang S. Bhagwat
-- **Email**: sarangbhagwat.developer@gmail.com
-- **GitHub**: https://github.com/sarangbhagwat/sff
-
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - PyTorch Geometric for excellent GNN tools
 - Google for the Gemini API
