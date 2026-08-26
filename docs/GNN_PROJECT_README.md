@@ -329,11 +329,7 @@ If you use this code in your research, please cite:
 ```
 
 ## Acknowledgments
-
-- PyTorch Geometric for excellent GNN tools
-- Google for the Gemini API
-- The BioSTEAM team for process simulation capabilities
-- The chemical engineering community for domain expertise
+- Sarang Bhagwat for extensive development of the SFF schema
 
 ---
 
